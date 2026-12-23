@@ -1,0 +1,17 @@
+{
+  "name": "findmyshot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Find your photos in a big trip album with a selfie. Runs entirely on your own laptop.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "start": "node scripts/start.mjs",
+    "share": "node scripts/start.mjs --share",
+    "build": "npm --prefix api run build && npm --prefix web run build",
+    "test": "npm --prefix api test",
+    "dev:ml": "python ml-worker/local_server.py",
+    "dev:api": "npm --prefix api run dev",
+    "dev:web": "npm --prefix web run dev"
+  }
+}

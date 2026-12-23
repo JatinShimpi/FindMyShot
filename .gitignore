@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# Face data and photos of real people. Never commit any of these.
+data/
+ml-worker/cache/
+*.pkl
+*.db
+*.sqlite*
+test_photos*/
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+*.HEIC
+*.heif
+
+# Downloaded face models
+ml-worker/models/
+
+# Private planning notes
+PLAN.md
+PROJECT_NOTES.md
