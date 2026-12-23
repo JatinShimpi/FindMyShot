@@ -1,6 +1,7 @@
 {
   "name": "findmyshot",
   "version": "0.1.0",
+  "license": "AGPL-3.0-only",
   "private": true,
   "description": "Find your photos in a big trip album with a selfie. Runs entirely on your own laptop.",
   "engines": { "node": ">=20" },

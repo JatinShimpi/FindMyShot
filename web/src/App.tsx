@@ -51,7 +51,10 @@ export function App() {
       </main>
 
       <footer className="border-t border-neutral-900 py-6 text-center text-xs text-neutral-500 font-mono">
-        FindMyShot. Your photos stay on this laptop.
+        FindMyShot. Your photos stay on this laptop.{' '}
+        <a href="https://github.com/JatinShimpi/FindMyShot" target="_blank" rel="noreferrer" className="underline hover:text-white">
+          Source code (AGPL-3.0)
+        </a>
       </footer>
     </div>
   );

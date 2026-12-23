@@ -76,6 +76,12 @@ On Windows, use `.venv\Scripts\python` for the second one.
 | `api/` | Node.js: albums, passcodes and photo files (SQLite) |
 | `web/` | React screens |
 
+## License
+
+Copyright (C) 2026 Jatin Shimpi. Licensed under the [GNU AGPL v3.0](LICENSE).
+
+You can use, change and share FindMyShot for free. If you distribute it, or let people use your modified version over a network, you must share your source code under the same license.
+
 ## Credits
 
 Face models: [AuraFace-v1](https://huggingface.co/fal/AuraFace-v1) by fal, Apache 2.0.
